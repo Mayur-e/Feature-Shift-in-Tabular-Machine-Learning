@@ -1,6 +1,5 @@
 # Feature-Shift-Aware Robustness for Tabular Machine Learning
 
-> **Note:** The accompanying research manuscript is currently unpublished and excluded from this repository. This repository provides the complete experimental notebooks, analysis scripts, evaluation results, and generated figures.
 
 ## Overview
 
