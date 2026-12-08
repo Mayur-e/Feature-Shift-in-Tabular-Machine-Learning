@@ -1,0 +1,61 @@
+# ==========================================
+# Unpublished Research Paper & Manuscripts
+# ==========================================
+*.tex
+*.docx
+research_paper*.pdf
+revised_paper*.pdf
+21-oct/revised_paper/revised_paper/research_paper_revised.pdf
+21-oct/revised_paper/revised_paper/original/
+21-oct/revised_paper/revised_paper/tables/
+21-oct/revised_paper/revised_paper/docs/
+
+# LaTeX build artifacts
+*.aux
+*.bbl
+*.blg
+*.log
+*.out
+*.toc
+*.fdb_latexmk
+*.fls
+*.synctex.gz
+
+# ==========================================
+# Large Data & Archives
+# ==========================================
+*.pkl
+*.zip
+
+# ==========================================
+# Personal, Submission Proofs & Reports
+# ==========================================
+*124B1B184*
+*AI_report*
+*Plag_report*
+*AI_Plag*
+*Similarity*
+21-oct/Printout/
+updated-6 sept/CGG ASS-3,4.pdf
+
+# ==========================================
+# Older Snapshot Folders & Superseded Drafts
+# ==========================================
+updated-6 sept/
+updated-14 sept/
+updated-11-oct/
+11-oct-new/paper_source_and_results/
+feature_shift_project_colab.ipynb
+feature_shift_project_colab-2.ipynb
+
+# ==========================================
+# Python / Jupyter / OS
+# ==========================================
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+env/
+.DS_Store
+Thumbs.db
