@@ -56,6 +56,16 @@ This project systematically benchmarks how tabular models degrade under feature 
 
 ---
 
+## Key Takeaways (What We Get from This Experimentation)
+
+1. **Which features are lost matters more than how many:** Under fixed-ratio removal, losing high-importance features degrades models far more severely than losing random features, and importance scores predict accuracy drop substantially better than raw feature-loss count (`R² = 0.79 vs. 0.13` on Electricity; `0.60 vs. 0.41` on MiniBooNE; `0.57 vs. 0.28` on JANNIS).
+2. **Label-free shift monitoring is viable:** Unsupervised cluster-reassignment signals track real accuracy degradation (`Spearman 0.77` on MiniBooNE, `0.60` on JANNIS), providing an early-warning indicator when deployment labels are unavailable.
+3. **Training-time masking prevents catastrophic drops:** Importance-weighted feature masking during training cuts 30% high-importance feature-loss drops from `40.5 → 2.7 pts` (`XGBoost`) and `28.8 → 1.7 pts` (`MLP`) on MiniBooNE—eliminating the need for emergency retraining.
+4. **Lightweight adaptation & recalibration replace most full retraining:** `Partial refit + re-calibration` recovers **95%** of full-retrain performance (`RandomForest` on MiniBooNE), and even `Static + re-calibration` alone recovers **65%–73%** of the accuracy gap while fixing severe probability miscalibration (`ECE` restored from `0.208–0.305` down to `0.015–0.048`).
+5. **Redundancy-aware subset selection (GA v2) builds inherent fault tolerance:** Optimizing feature subsets against external-loss fitness yields models that degrade gracefully (`0.907 → 0.867`) even when the top-15 global features fail.
+
+---
+
 ## Repository Structure
 
 ```text
